@@ -1,4 +1,4 @@
-# HiperGator PubMedQA Training and Evaluation
+# BioRecall
 
 This repository contains scripts for fine-tuning and evaluating biomedical NLI and generative QA models on PubMedQA data. The project includes PubMedBERT-based NLI training, synthetic NLI dataset preparation, FLAN-T5 / T5 fine-tuning for long-answer generation, and evaluation workflows for model quality and hallucination.
 You can check out the models on my HuggingFace handle: https://huggingface.co/sharraks97
